@@ -1,0 +1,122 @@
+{
+    "shop_instance_id": "uuid",
+    "order_number": "string",
+    "order_date": "YYYY-MM-DDTHH:MM:SSZ",
+    "customer_email": "string",
+    "financial_status": "string",
+    "payment_method_id": "uuid (optional)",
+    "payment_method_name": "string (optional)",
+    "requested_warehouse_id": "uuid (optional)",
+    "requested_warehouse_name": "string (optional)",
+    "requested_delivery_date": "YYYY-MM-DDTHH:MM:SSZ (optional)",
+    "order_priority": "integer (optional, 1-99)",
+    "picking_date": "YYYY-MM-DDTHH:MM:SSZ (optional)",
+    "print_return_label": "boolean (optional, default: false)",
+    "picking_hint": "string (optional)",
+    "packing_hint": "string (optional)",
+    "order_type": "string (optional)",
+    "shipping_address": {
+        "first_name": "string",
+        "last_name": "string",
+        "country_code": "string",
+        "city": "string",
+        "zip": "string",
+        "address_1": "string",
+        "address_2": "string (optional)",
+        "company": "string (optional)",
+        "phone": "string (optional)",
+        "title": "string (optional)",
+        "country": "string (optional)",
+        "province_code": "string (optional)",
+        "province": "string (optional)",
+        "longitude": "number (optional)",
+        "latitude": "number (optional)",
+        "contact_person": "string (optional)",
+        "department": "string (optional)",
+        "sub_department": "string (optional)",
+        "address_type": "string (optional, enum: private, business)"
+    },
+    "billing_address": {
+        "first_name": "string",
+        "last_name": "string",
+        "country_code": "string",
+        "city": "string",
+        "zip": "string",
+        "address_1": "string",
+        "address_2": "string (optional)",
+        "company": "string (optional)",
+        "phone": "string (optional)",
+        "title": "string (optional)",
+        "country": "string (optional)",
+        "province_code": "string (optional)",
+        "province": "string (optional)",
+        "longitude": "number (optional)",
+        "latitude": "number (optional)",
+        "VAT_number": "string (optional)",
+        "contact_person": "string (optional)",
+        "department": "string (optional)",
+        "sub_department": "string (optional)",
+        "address_type": "string (optional, enum: private, business)"
+    },
+    "shipping_price": {
+        "currency": "string",
+        "price_net_after_discount": "number",
+        "tax_amount": "number",
+        "tax_rate": "number",
+        "price": "number",
+        "tax": "number",
+        "discount": "number",
+        "discount_gross": "number"
+    },
+    "custom_attributes": [
+        {
+            "attribute_key": "string",
+            "attribute_value": "string"
+        }
+    ],
+    "order_items": [
+        {
+            "quantity": "integer (minimum: 1)",
+            "product": {
+                "sku": "string"
+            },
+            "shipment_options": [
+                {
+                    "id": "uuid (optional)",
+                    "name": "string (optional)"
+                }
+            ],
+            "price_set": [
+                {
+                    "quantity": "integer",
+                    "currency": "string",
+                    "price_net_after_discount": "number",
+                    "tax_amount": "number",
+                    "tax_rate": "number",
+                    "price": "number",
+                    "tax": "number",
+                    "discount": "number",
+                    "discount_gross": "number"
+                }
+            ],
+            "custom_attributes": [
+                {
+                    "attribute_key": "string",
+                    "attribute_value": "string"
+                }
+            ],
+            "requested_batch": "string (optional)",
+            "requested_batch_expiration_date": "YYYY-MM-DDTHH:MM:SSZ (optional)",
+            "picking_hint": "string (optional)",
+            "packing_hint": "string (optional)"
+        }
+    ],
+    "attachments": [
+        {
+            "attachment_type": "string",
+            "url": "string (optional)",
+            "content": "string (optional)",
+            "file_name": "string (optional)"
+        }
+    ]
+}
